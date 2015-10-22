@@ -1,4 +1,4 @@
-Kaikki tehtävät tällä sivulla. Tehtyäsi kaikki plaaplaa
+Kaikki tehtävät tällä sivulla. Tehtyäsi kaikki lähetä maili luukkaiselle
 
 ##1 Travis
 
