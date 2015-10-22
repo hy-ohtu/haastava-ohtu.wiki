@@ -35,7 +35,7 @@ Forkkaa [Hacker news -repo](https://github.com/hy-ohtu/HackerNewsUutiset) ja tee
 
 Tee Pull Request refaktorointimuutoksesta. Kaikki repoon liian paljon konflikteja aiheuttamattomat, aikaisemmin tekemättömät refaktoroinnit hyväksytään. 
 
-##8 Versionhallinnan sisäinen toiminta
+##3 Versionhallinnan sisäinen toiminta
 
 Ohjelmistokehittäjän yleissivistykseen kuuluu myös tietää, miten git toimii sisäiseltä rakenteeltaan. Lue https://git-scm.com/book/en/v2/Git-Internals-Git-Objects. 
 
@@ -47,7 +47,7 @@ Git on melko monimutkainen joten emme ota suoraan mallia siitä, vaan koodaamme 
 
 Tee forkattuun ohtu2015 -repoosi kansio viikko2 ja lisää ohjelmasi koodit sinne.
 
-## 9. Coveralls
+## 4. Coveralls
 
 [Coveralls](https://coveralls.io/) on raportointityökalu joka on yhteensopiva Travisin kanssa. 
 
@@ -57,7 +57,7 @@ Nyt konffaamme Uutislukijalle Coveralls -raporttityökalun. Kirjaudu sisään gi
 
 Konfiguroi Uutislukijan README näyttämään coverallsin README -badge, markdown-tägi löytyy edellisen kuvan oikealta laidalta. 
 
-##10 Johdantoa lisensseihin
+##5 Johdantoa lisensseihin
 
 Open Source Initiative on voittoa tuottamaton organisaatio, joka perustettiin vuonna 1998 muinaisen Netscape Communicatorin lähdekoodin julkaisun innoittamana viralliseksi avoimen lähdekoodin asioita ajavaksi organisaatioksi. OSI on aktiivisesti osallistunut avoimen lähdekoodin yhteisön rakennukseen, julkiseen näkyvyyteen sekä koulutukseen. 
 
@@ -71,6 +71,6 @@ Sekä vastaa kysymykseen: kun olet löytänyt sopivan lisenssin, mitä teet kun 
 
 Lisää tiedosto forkatun ohtu2015 -reposi kansioon viikko2. 
 
-##11 Lisenssit
+##6 Lisenssit
 
 [Tmc-netbeans](https://github.com/testmycode/tmc-netbeans) on epäyhteensopiva [eclipsen](https://eclipse.org/legal/eplfaq.php) kanssa. Miksi? Kirjoita syy tiedostoon ja lisää se ohtu2015 -reposi viikko2-kansioon. 
