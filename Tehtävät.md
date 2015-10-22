@@ -5,7 +5,7 @@ Toistaiseksi kaikki tehtävät samalla sivulla.
 ##Oletetut esitiedot 
 * Tässä tehtävässä ei esitietovaatimuksia
 
-Travis on toinen Continuous Integration -järjestelmä. Kirjaudu sisään Github -tunnuksillasi osoitteessa https://travis-ci.org/. 
+Travis on toinen Continuous Integration -järjestelmä ohtussa käsitellyn Jenkinsin lisäksi. Kirjaudu sisään Github -tunnuksillasi osoitteessa https://travis-ci.org/. 
 
 Käytämme esimerkkinä Uutislukija -mavenprojektia, jolla on oma github-repositorio. UutisLukija on käyttöliittymä Päivän Uutiset -rajapinnan toteuttavien uutishakuohjelmien uutisten lukemiseen. UutisLukija käyttää maven-riippuvuutenaan Päivän Uutiset -rajapinnan toteuttavaa [HackerNewsUutiset-repositoriota](https://github.com/hy-ohtu/HackerNewsUutiset), jolla taas on maven-riippuvuutena 
 [Päivän Uutiset -rajapinnan repositorio](https://github.com/hy-ohtu/PaivanUutiset)
