@@ -1,4 +1,4 @@
-Toistaiseksi kaikki tehtävät samalla sivulla.
+Kaikki tehtävät tällä sivulla. Tehtyäsi kaikki plaaplaa
 
 ##1 Travis
 
