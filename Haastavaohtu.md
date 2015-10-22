@@ -1,4 +1,4 @@
-Haastavaohtu on 1op kurssi, joka sisältää syksyn 2015 Ohjelmistotuotanto -kurssilla olleet uudet haastavat tehtävät. Kurssi on tarkoitettu ohtun peruslaskarit tehneille tai ennen syksyä 2015 ohtun käyneille. Tehtyäsi kaikki lähetä maili luukkaiselle
+Haastavaohtu on 13 tehtävän eli 1 opintopisteen kurssi, joka sisältää syksyn 2015 Ohjelmistotuotanto -kurssilla olleet uudet haastavat tehtävät. Kurssi on tarkoitettu ohtun peruslaskarit tehneille tai ennen syksyä 2015 ohtun käyneille. Tehtävät voi tehdä milloin vain, ja tukea saa IRCnetistä #ohtu2015. Tehtyäsi tehtävät lähetä maili luukkaiselle
 
 ##1 Travis
 
