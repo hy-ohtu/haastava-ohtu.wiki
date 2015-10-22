@@ -1,4 +1,4 @@
-Kaikki tehtävät tällä sivulla. Tehtyäsi kaikki lähetä maili luukkaiselle
+Haastavaohtu on 1op kurssi, joka sisältää syksyn 2015 Ohjelmistotuotanto -kurssin uudet haastavat tehtävät. Tehtyäsi kaikki lähetä maili luukkaiselle
 
 ##1 Travis
 
