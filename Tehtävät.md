@@ -74,3 +74,13 @@ Lisää tiedosto forkatun ohtu2015 -reposi kansioon viikko2.
 ##6 Lisenssit
 
 [Tmc-netbeans](https://github.com/testmycode/tmc-netbeans) on epäyhteensopiva [eclipsen](https://eclipse.org/legal/eplfaq.php) kanssa. Miksi? Kirjoita syy tiedostoon ja lisää se ohtu2015 -reposi viikko2-kansioon. 
+
+##7 Wiremockitus
+
+[Wiremock](http://wiremock.org/) on työkalu nettiä käyttävien softakomponenttien mockitukseen. Tässä tehtävässä testaamme ja  mockitamme [Hacker News Uutiset](https://github.com/hy-ohtu/HackerNewsUutiset) niin, ettei testaus tarvitse enää nettiyhteyttä. 
+
+* Forkkaa repo jos sinulla ei vielä ole forkkia
+* Kirjoita Hacker News Uutisille JUnit-testit niin että testikattavuus on mahdollisimman lähellä 100%. Muuta tarvittaessa koodia paremmin testattavaksi. 
+* Kirjoita yksikkötestit myös PaivanUutisille ja UutisLukijalle joiden repot löytyvät [täältä](https://github.com/hy-ohtu/). Forkkaa repot ja aseta travis käyttämään forkkejasi 
+* Wiremockita ja testaa että testit toimivat kun laitat nettiyhteyden pois päältä
+* **Huom. älä yritä lisätä get-stubille "Accept"-headeria!**
