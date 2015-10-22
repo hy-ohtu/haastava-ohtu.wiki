@@ -550,8 +550,6 @@ Esimerkissä <code>Http</code> ja <code>ApiResponse</code> ovat siis omatekemiä
 
 Muuta clientiä ja Product-palvelua siten että ne käyttävät uutta kirjastoa.
 
-## seuraavat 3 eivät enää ole vaadittuja kurssin "normaalilaskareiksi", jos tavoittelet haastavien tehtävien lisäopintopisteitä, niin tee myös seuraavat
-
 ### osa 6: konfiguraatiopalvelu
 
 Palveluiden ja asiakkaan, tai kirjaston koodissa on kovakoodattuna urleja, palvelun oma porttinumero ja tietokantakonfiguraatioita. Toteuta erillinen palvelu, _ConfigurationService_, jota käyttäen kaikki muut ohjelman komponentit saavat kaikki konfiguraatiotietonsa. Konfuguraatiopalvelin palauttaa ohjelmiston konfiguraatiot jsonina esim. seuraavaan tapaan:
