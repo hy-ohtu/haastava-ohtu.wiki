@@ -1,5 +1,7 @@
 Haastavaohtu on 13 tehtävän eli 1 opintopisteen kurssi, joka sisältää syksyn 2015 Ohjelmistotuotanto -kurssilla olleet uudet haastavat tehtävät. Kurssi on tarkoitettu ohtun peruslaskarit tehneille tai ennen syksyä 2015 ohtun käyneille. Tehtävät voi tehdä milloin vain, ja tukea saa IRCnetistä #ohtu2015. Tehtyäsi tehtävät lähetä maili luukkaiselle
 
+Ennen aloittamista forkkaa tämä haastavaohtu -repo, joitakin tehtäviä palautetaan forkkiin. 
+
 ##1 Travis
 
 ##Oletetut esitiedot 
@@ -73,7 +75,7 @@ Lisää tiedosto forkatun ohtu2015 -reposi kansioon viikko2.
 
 ##6 Lisenssit
 
-[Tmc-netbeans](https://github.com/testmycode/tmc-netbeans) on epäyhteensopiva [eclipsen](https://eclipse.org/legal/eplfaq.php) kanssa. Miksi? Kirjoita syy tiedostoon ja lisää se ohtu2015 -reposi viikko2-kansioon. 
+[Tmc-netbeans](https://github.com/testmycode/tmc-netbeans) on epäyhteensopiva [eclipsen](https://eclipse.org/legal/eplfaq.php) kanssa. Miksi? Kirjoita syy tiedostoon ja lisää se haastavaohtu -reposi viikko2-kansioon. 
 
 ##7 Wiremockitus
 
