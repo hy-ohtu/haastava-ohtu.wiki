@@ -47,7 +47,7 @@ Git on melko monimutkainen joten emme ota suoraan mallia siitä, vaan koodaamme 
 * <code>ohtuv save tiedostonnimi</code> tallentaa tiedostosta kopion .ohtuv -kansioon. Tiedostolle annetaan nimeksi timestamp ja tiedostonnimi yhdistettynä tyyliin "6.9.2015.15:34.ekatiedosto". Jos nykyisessä hakemistossa ei ole .ohtuv -kansiota, ohjelma lähtee hakemaan ylähakemistoista kansiota ja tallentaa kopion ensimmäisenä löytyvään. Jos .ohtuv -kansiota ei löydy edes juuresta, ohjelma ilmoittaa ettei löytänyt ohtuv -repositoriota. 
 * esimerkiksi <code>ohtuv restore 6.9.2015 ekatiedosto</code> palauttaa 6.9.2015.15:34.ekatiedosto -tiedoston nykyiseksi ekatiedostoksi. Jos päivältä 6.9.2015 on useita eri kopioita, ohjelma listaa jokaisen niistä nimen ja pyytää käyttäjää spesifioimaan tarkemmin. 
 
-Tee forkattuun ohtu2015 -repoosi kansio viikko2 ja lisää ohjelmasi koodit sinne.
+Lisää ohjelmasi koodit haastavaohtu -repoosi. 
 
 ## 4. Coveralls
 
@@ -75,7 +75,7 @@ Lisää tiedosto forkatun ohtu2015 -reposi kansioon viikko2.
 
 ##6 Lisenssit
 
-[Tmc-netbeans](https://github.com/testmycode/tmc-netbeans) on epäyhteensopiva [eclipsen](https://eclipse.org/legal/eplfaq.php) kanssa. Miksi? Kirjoita syy tiedostoon ja lisää se haastavaohtu -reposi viikko2-kansioon. 
+[Tmc-netbeans](https://github.com/testmycode/tmc-netbeans) on epäyhteensopiva [eclipsen](https://eclipse.org/legal/eplfaq.php) kanssa. Miksi? Kirjoita syy tiedostoon ja lisää se haastavaohtu -repoosi.
 
 ##7 Wiremockitus
 
@@ -96,8 +96,6 @@ Ei haittaa vaikka et olisi tehnyt elämäsi aikana vielä yhtään web-sovellust
 Ohjelmoinnin sijaan pääpaino tehtävässä on konfiguroinnilla. Tehtävässä tulee toteuttaa [continuous deployment pipeline](http://martinfowler.com/bliki/DeploymentPipeline.html), jonka avulla jokainen testit läpäisevä githubiin pushattu versio deployataan automaattisesti [herokuun](https://www.heroku.com/)
 
 Automatisoidun testauksen tulee olla kattavaa, rivikattavuudeltaan mielellään vähintään 90%. Pelkkä automatisoitu yksikkötestaaminen ei riitä, ohjelmaa tulee testata myös selaimen tasolla (katso viheitä testaamiseen [täältä](https://github.com/hy-ohtu/ohtu2015/wiki/Laskari-4-haastava#vihjeit%C3%A4)). Ohjelman testiraportin pitää olla nähtävissä Coverallsissa. Travis- ja Coveralls-badget tulee olla näkyvillä projektin repositorion readmessa. Readmesta tulee myös löytyä linkki ohjelman herokuun deployattuun versioon.
-
-Palauta tehtävä laittamalla palautelomakkeen kommenttiosaan linkki ohjelman repositorioon. 
 
 Tehtävä voi olla osin haastava, kysy apua jos juutut. Muista kuitenkin lukea ensin [http://sparkjava.com/](http://sparkjava.com/) documentation ja tutorial.
 
@@ -397,8 +395,6 @@ Tee viime viikon webissä toimivasta uutislukijasta gradlella buildattava versio
 <pre>
 melkki$ java -jar spark_gradle-all.jar
 </pre>
-
-Jos et tehnyt tehtävää, voit ottaa pohjaksesi [esimerkkivastauksen](https://github.com/mluukkai/sparc_test)
 
 ##13 REST-api ja mikropalveluarkkitehtuuri
 
