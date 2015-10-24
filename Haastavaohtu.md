@@ -1,4 +1,4 @@
-Haastavaohtu on 13 tehtävän eli 1 opintopisteen kurssi, joka sisältää syksyn 2015 Ohjelmistotuotanto -kurssilla olleet uudet haastavat tehtävät. Kurssi on tarkoitettu ohtun peruslaskarit tehneille tai ennen syksyä 2015 ohtun käyneille. Tehtävät voi tehdä milloin vain, ja tukea saa IRCnetistä #ohtu2015. Tehtyäsi tehtävät lähetä maili luukkaiselle
+Haastavaohtu on 14 tehtävän eli 1 opintopisteen kurssi, joka sisältää syksyn 2015 Ohjelmistotuotanto -kurssilla olleet uudet haastavat tehtävät. Kurssi on tarkoitettu ohtun peruslaskarit tehneille tai ennen syksyä 2015 ohtun käyneille. Tehtävät voi tehdä milloin vain, ja tukea saa IRCnetistä #ohtu2015. Tehtyäsi tehtävät lähetä maili luukkaiselle
 
 Ennen aloittamista forkkaa tämä haastavaohtu -repo, joitakin tehtäviä palautetaan forkkiin. 
 
@@ -198,7 +198,7 @@ Voimme suorittaa pluginin missä tahansa hakemistossa, myös sellaisissa joissa 
 
 Miksi plugin toimii nyt yhtäkkiä koneesi jokaisessa hakemistossa? Kun asennat pluginin komennolla _mvn install_ tallentuu pluginista generoitu jar-tiedosto koneesi hakemistossa _.m2_-sijaitsevaan lokaaliin maven-repositorioon. Kun suoritat pluginin, maven etsii pluginin koodia ensisijaisesti lokaalista repositoriosta.
 
-## 2 Pluginin parametrit
+## 10 Pluginin parametrit
 
 Useat Maven pluginit vaativat käyttäjältä parametreja. Voimme määritellä annotaatioden avulla, että pluginimme goal _laheta_ ottaa parametrin nimeltään _viesti_, jonka oletusarvo on "Hello Mojo!". Huomaa että parametrillä on sama nimi kuin aiemmin määrittelemällämme attribuutilla.
 
@@ -272,7 +272,7 @@ mluukkai@melkki:~$ mvn viesti:lahetys -Dlahetys.tervehdys="Auf wiedersehen" -Dla
 [INFO] Auf wiedersehen plugin
 ```
 
-## 10 code-plugin
+## 11 code-plugin
 
 Tehdään plugin, jonka avulla käyttäjän on mahdollista tehdä erilaisia kyselyjä projektin lähdekoodiin.  Pluginistasi siis tulee tehdä sellainen, että se toimii ainoastaan projektin yhteydessä.
 
@@ -372,7 +372,7 @@ melkki$ mvn code:todo -Dtodo.rows=2
 [INFO] ------------------------------------------------------------------------
 </pre>
 
-## 11 Hello gradle
+## 12 Hello gradle
 
 [Gradle](http://gradle.org/) on mavenia uudempi, erityisesti Android-maailmassa suosittu projektinhallinta/buildi-järjestelmä. 
 
@@ -388,7 +388,7 @@ Kokeile ainakin seuraavia:
 
 Jos olet NetBeansin käyttäjä, asenna NB:hen gradle-plugin.
 
-## 12 Spark with gradle
+## 13 Spark with gradle
 
 Tee viime viikon webissä toimivasta uutislukijasta gradlella buildattava versio. Riittää, että pystyt kääntämään koodin, ajamaan testit ja generoimaan kaikki riippuvuudet sisältävät jar-tiedoston, jonka voi suorittaa seruaavaan tapaan:
 
@@ -396,7 +396,7 @@ Tee viime viikon webissä toimivasta uutislukijasta gradlella buildattava versio
 melkki$ java -jar spark_gradle-all.jar
 </pre>
 
-##13 REST-api ja mikropalveluarkkitehtuuri
+##14 REST-api ja mikropalveluarkkitehtuuri
 
 <em>Tehtävässä on osat 1-7. </b> </em> 
 
